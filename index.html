@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ershad Alam - Angular Developer and Frontend Engineer portfolio featuring enterprise UI, Angular 16, accessibility, responsive design, and performance-focused frontend engineering.">
+  <meta name="theme-color" content="#030611">
+  <meta property="og:title" content="Ershad Alam | Angular Developer & Frontend Engineer">
+  <meta property="og:description" content="Premium portfolio for a 9+ year Angular and frontend engineer building enterprise-grade responsive web applications.">
+  <meta property="og:type" content="website">
+  <title>Ershad Alam | Angular Developer & Frontend Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet"></noscript>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+
+  <div class="loader" id="loader" aria-live="polite" aria-label="Loader Animation">
+    <div class="loader-panel">
+      <div class="loader-top">
+        <span class="loader-light bg-[#ff174f]"></span>
+        <span class="loader-light bg-[#ffc857]"></span>
+        <span class="loader-light bg-[#00e5ff]"></span>
+        <span class="ml-2 font-mono text-xs text-white/50">ershad-os.boot</span>
+      </div>
+      <div class="loader-terminal">
+        <span class="boot-line">$ ng build --configuration portfolio</span>
+        <span class="boot-line">✓ compiling Angular-grade interface modules</span>
+        <span class="boot-line">✓ hydrating motion system + accessible fallbacks</span>
+        <span class="boot-line">✓ deploying futuristic frontend cockpit</span>
+        <div class="loader-bar"><div class="loader-progress" id="loaderProgress"></div></div>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <nav class="flex items-center justify-between px-4 py-3 md:px-5" aria-label="Primary navigation">
+      <a href="#home" class="magnetic flex items-center gap-3 rounded-full" aria-label="Ershad Alam home">
+        <span class="grid h-10 w-10 place-items-center rounded-full border border-cyan-300/30 bg-cyan-300/10 font-mono text-sm font-bold text-cyan-100">EA</span>
+        <span class="hidden sm:block">
+          <span class="block text-sm font-bold leading-none">Ershad Alam</span>
+          <span class="block font-mono text-[11px] text-white/45">Angular Developer</span>
+        </span>
+      </a>
+      <div class="hidden items-center gap-5 font-mono text-[12px] lg:flex">
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#experience">Experience</a>
+        <a class="nav-link" href="#skills">Skills</a>
+        <a class="nav-link" href="#projects">Projects</a>
+        <a class="nav-link" href="#services">Services</a>
+        <a class="nav-link" href="#contact">Contact</a>
+      </div>
+      <div class="hidden items-center gap-3 md:flex">
+        <a class="magnetic btn btn-ghost text-sm" href="mailto:ershadalam92@gmail.com">Hire / Collaborate</a>
+      </div>
+      <button id="mobileToggle" class="grid h-11 w-11 place-items-center rounded-full border border-white/10 bg-white/5 lg:hidden" type="button" aria-label="Open navigation" aria-expanded="false">
+        <span class="h-[2px] w-5 bg-white"></span>
+      </button>
+    </nav>
+  </header>
+
+  <div class="mobile-panel" id="mobilePanel" aria-label="Mobile navigation">
+    <a class="nav-link py-3" href="#about">About</a>
+    <a class="nav-link py-3" href="#experience">Experience</a>
+    <a class="nav-link py-3" href="#skills">Skills</a>
+    <a class="nav-link py-3" href="#projects">Projects</a>
+    <a class="nav-link py-3" href="#services">Services</a>
+    <a class="nav-link py-3" href="#contact">Contact</a>
+  </div>
+
+  <main id="main">
+    <section id="home" class="hero" data-section>
+      <div class="section-shell grid gap-10 lg:grid-cols-[1.02fr_.98fr] lg:items-center">
+        <div data-reveal>
+          <div class="hero-kicker">
+            <span class="status-dot"></span>
+            <span>available for Angular / frontend engineering roles</span>
+          </div>
+          <h1 class="hero-title">
+            <span class="block overflow-hidden"><span class="block">Frontend</span></span>
+            <span class="block overflow-hidden"><span class="block text-gradient">Engineer</span></span>
+            <span class="block overflow-hidden"><span class="block">for serious web systems.</span></span>
+          </h1>
+          <p class="hero-lede">
+            I’m Ershad Alam, a New Delhi based Frontend and Angular Developer with 9+ years of experience building responsive, accessible, enterprise-grade web applications across government platforms, portals, dashboards, and product interfaces.
+          </p>
+          <div class="hero-cta">
+            <a class="magnetic btn btn-primary" href="#projects">Explore featured builds</a>
+            <a class="magnetic btn btn-ghost" href="mailto:ershadalam92@gmail.com">Start a conversation</a>
+          </div>
+          <div class="hero-stats" aria-label="Professional highlights">
+            <div class="stat-card liquid-card">
+              <div class="stat-value">9+</div>
+              <div class="stat-label">Years in frontend delivery</div>
+            </div>
+            <div class="stat-card liquid-card">
+              <div class="stat-value">Angular 16</div>
+              <div class="stat-label">Enterprise project experience</div>
+            </div>
+            <div class="stat-card liquid-card">
+              <div class="stat-value" id="localClock">IST</div>
+              <div class="stat-label">New Delhi, India</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual" data-reveal>
+          <div class="orbit-ring" aria-hidden="true"></div>
+          <div class="visual-shell tilt-card">
+            <img src="assets/illustrations/developer-core.svg" alt="Futuristic Angular developer command center illustration">
+          </div>
+          <div class="float-chip">Angular • TypeScript • WCAG</div>
+          <div class="float-terminal" aria-label="Code sample panel">
+            <div class="term-bar"><span class="term-dot"></span><span class="term-dot"></span><span class="term-dot"></span><span class="ml-2 text-white/45">component.signal.ts</span></div>
+            <code>
+              <span class="code-line"><span class="key">const</span> engineer = <span class="val">'Ershad Alam'</span>;</span>
+              <span class="code-line"><span class="key">stack</span>.ship(['Angular', 'TypeScript']);</span>
+              <span class="code-line"><span class="key">ui</span>.optimize({ a11y: true, responsive: true });</span>
+            </code>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section-pad" data-section>
+      <div class="section-shell">
+        <div data-reveal>
+          <span class="section-eyebrow">01 / About</span>
+          <h2 class="section-title">A UI designer’s eye with an Angular engineer’s discipline.</h2>
+          <p class="section-copy mt-5">Ershad blends enterprise frontend engineering with practical UI/UX design roots. His work spans Angular applications, responsive web platforms, government digital services, reusable components, API-integrated views, accessibility standards, and performance-conscious implementation.</p>
+        </div>
+        <div class="about-grid">
+          <article class="glass-panel about-card liquid-card" data-reveal>
+            <p class="text-lg leading-8 text-white/78">The professional story is not just “I build screens.” It is: I translate product, government, and enterprise requirements into stable interfaces that work across devices, browsers, teams, and future iterations.</p>
+            <div class="mt-8 grid gap-3 sm:grid-cols-2">
+              <div class="rounded-3xl border border-white/10 bg-white/[.04] p-4">
+                <div class="font-mono text-xs uppercase tracking-[.18em] text-cyan-200/70">Engineering</div>
+                <div class="mt-2 text-white/85">Angular components, TypeScript, SCSS, Tailwind, API UI, Git workflows.</div>
+              </div>
+              <div class="rounded-3xl border border-white/10 bg-white/[.04] p-4">
+                <div class="font-mono text-xs uppercase tracking-[.18em] text-pink-200/70">Experience</div>
+                <div class="mt-2 text-white/85">Government services, telecom portals, dashboards, WordPress platforms, UI design.</div>
+              </div>
+            </div>
+          </article>
+          <aside class="glass-panel about-orbit liquid-card" data-reveal>
+            <div class="orbit-core" aria-label="Professional capability orbit">
+              <div class="orbit-node">Angular<br>Apps</div>
+              <div class="orbit-node">WCAG<br>A11y</div>
+              <div class="orbit-node">Responsive<br>UI</div>
+              <div class="orbit-node">Design<br>Systems</div>
+              <div class="orbit-center"><span class="font-mono text-sm text-cyan-100">Frontend<br>Command<br>Center</span></div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="section-pad" data-section>
+      <div class="section-shell">
+        <div data-reveal>
+          <span class="section-eyebrow">02 / Experience Timeline</span>
+          <h2 class="section-title">From UI design craft to enterprise Angular architecture.</h2>
+          <p class="section-copy mt-5">A career arc that started with responsive interface design and evolved into scalable Angular delivery for enterprise and public-sector digital platforms.</p>
+        </div>
+        <div class="timeline-wrap">
+          <div class="timeline-line" aria-hidden="true"></div>
+          <div class="timeline-progress" aria-hidden="true"></div>
+          <article class="timeline-item">
+            <div class="timeline-card liquid-card" data-reveal>
+              <div class="timeline-date">Feb 2021 — Present • Noida</div>
+              <h3 class="timeline-role">Frontend Developer / Angular Developer</h3>
+              <div class="timeline-company">Netoyed Services Pvt Ltd</div>
+              <ul class="timeline-list list-disc pl-5">
+                <li>Developed and maintained enterprise-level web applications using Angular, TypeScript, HTML5, SCSS, and Tailwind CSS.</li>
+                <li>Built responsive and accessible interfaces optimized for desktop, tablet, and mobile.</li>
+                <li>Integrated reusable Angular components and optimized frontend architecture for maintainability.</li>
+                <li>Worked on government and enterprise digital platforms with responsive UI and accessibility standards.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-card liquid-card" data-reveal>
+              <div class="timeline-date">Aug 2017 — Apr 2020 • Noida</div>
+              <h3 class="timeline-role">UI Developer / UI Designer</h3>
+              <div class="timeline-company">Commdel Consulting Services Pvt Ltd</div>
+              <ul class="timeline-list list-disc pl-5">
+                <li>Designed and developed responsive websites and applications using Angular, Bootstrap, SCSS, and JavaScript.</li>
+                <li>Converted UI/UX wireframes into functional frontend interfaces with pixel-perfect accuracy.</li>
+                <li>Enhanced applications with reusable UI components and modern styling practices.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-card liquid-card" data-reveal>
+              <div class="timeline-date">Jan 2015 — Aug 2017 • New Delhi</div>
+              <h3 class="timeline-role">UI Designer</h3>
+              <div class="timeline-company">Alif Interactive Pvt Ltd</div>
+              <ul class="timeline-list list-disc pl-5">
+                <li>Developed modern responsive website interfaces using HTML5, CSS3, JavaScript, WordPress, and OpenCart.</li>
+                <li>Customized WordPress themes and optimized website layouts for improved user experience.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section-pad" data-section>
+      <div class="section-shell">
+        <div data-reveal>
+          <span class="section-eyebrow">03 / Skills</span>
+          <h2 class="section-title">Built for complex UI, strict timelines, and maintainable frontend systems.</h2>
+        </div>
+        <div class="skills-grid">
+          <div class="glass-panel about-card liquid-card" data-reveal>
+            <div class="skill-row">
+              <div class="skill-meta"><span>Angular + TypeScript</span><span>94%</span></div>
+              <div class="skill-track"><div class="skill-fill" data-skill="94"></div></div>
+            </div>
+            <div class="skill-row">
+              <div class="skill-meta"><span>HTML5 / CSS3 / SCSS</span><span>96%</span></div>
+              <div class="skill-track"><div class="skill-fill" data-skill="96"></div></div>
+            </div>
+            <div class="skill-row">
+              <div class="skill-meta"><span>Responsive UI</span><span>95%</span></div>
+              <div class="skill-track"><div class="skill-fill" data-skill="95"></div></div>
+            </div>
+            <div class="skill-row">
+              <div class="skill-meta"><span>Accessibility / Cross-browser</span><span>88%</span></div>
+              <div class="skill-track"><div class="skill-fill" data-skill="88"></div></div>
+            </div>
+            <div class="skill-row">
+              <div class="skill-meta"><span>Figma to Frontend</span><span>90%</span></div>
+              <div class="skill-track"><div class="skill-fill" data-skill="90"></div></div>
+            </div>
+          </div>
+          <div class="matrix-grid" data-reveal>
+            <div class="matrix-cell liquid-card"><strong>Frontend</strong><span>Angular 7+, Angular 16, TypeScript, JavaScript ES6+, HTML5, CSS3, SCSS, SASS, Tailwind CSS, Bootstrap.</span></div>
+            <div class="matrix-cell liquid-card"><strong>Frameworks</strong><span>Angular, React JS, jQuery, WordPress, OpenCart with reusable UI and platform customization experience.</span></div>
+            <div class="matrix-cell liquid-card"><strong>UI / UX</strong><span>Figma, Adobe Photoshop, Illustrator, responsive design, UI prototyping, pixel-accurate implementation.</span></div>
+            <div class="matrix-cell liquid-card"><strong>Delivery</strong><span>Git, GitHub, Bitbucket, SVN, Jira, Agile, Scrum, Docker, XAMPP, browser devtools, API integration.</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tech" class="section-pad" data-section>
+      <div class="section-shell">
+        <div data-reveal>
+          <span class="section-eyebrow">04 / Tech Stack</span>
+          <h2 class="section-title">A modern frontend stack wrapped in a developer ecosystem aesthetic.</h2>
+          <p class="section-copy mt-5">The tech-stack strip uses local SVG brand assets and a pause-on-hover marquee interaction to keep the section alive without turning it into a generic logo wall.</p>
+        </div>
+        <div class="tech-cloud" data-reveal>
+          <div class="tech-track" aria-label="Technology stack marquee">
+            <div class="tech-chip"><img src="assets/icons/angular.svg" alt="">Angular</div>
+            <div class="tech-chip"><img src="assets/icons/typescript.svg" alt="">TypeScript</div>
+            <div class="tech-chip"><img src="assets/icons/javascript.svg" alt="">JavaScript</div>
+            <div class="tech-chip"><img src="assets/icons/html5.svg" alt="">HTML5</div>
+            <div class="tech-chip"><img src="assets/icons/css.svg" alt="">CSS3</div>
+            <div class="tech-chip"><img src="assets/icons/sass.svg" alt="">SCSS</div>
+            <div class="tech-chip"><img src="assets/icons/tailwindcss.svg" alt="">Tailwind</div>
+            <div class="tech-chip"><img src="assets/icons/bootstrap.svg" alt="">Bootstrap</div>
+            <div class="tech-chip"><img src="assets/icons/react.svg" alt="">React</div>
+            <div class="tech-chip"><img src="assets/icons/jquery.svg" alt="">jQuery</div>
+            <div class="tech-chip"><img src="assets/icons/wordpress.svg" alt="">WordPress</div>
+            <div class="tech-chip"><img src="assets/icons/git.svg" alt="">Git</div>
+            <div class="tech-chip"><img src="assets/icons/github.svg" alt="">GitHub</div>
+            <div class="tech-chip"><img src="assets/icons/bitbucket.svg" alt="">Bitbucket</div>
+            <div class="tech-chip"><img src="assets/icons/docker.svg" alt="">Docker</div>
+            <div class="tech-chip"><img src="assets/icons/figma.svg" alt="">Figma</div>
+            <div class="tech-chip"><img src="assets/icons/jira.svg" alt="">Jira</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section-pad" data-section>
+      <div class="section-shell">
+        <div data-reveal>
+          <span class="section-eyebrow">05 / Featured Projects</span>
+          <h2 class="section-title">Interactive project console instead of repetitive project cards.</h2>
+          <p class="section-copy mt-5">Click a project to switch the live preview. Each item is resume-grounded and avoids confidential or invented metrics.</p>
+        </div>
+        <div class="projects-layout">
+          <div class="project-list" data-reveal>
+            <button class="project-button" type="button" data-project="audit360"><strong>Audit360 Portal</strong><span>Angular 16 enterprise platform with responsive SCSS architecture.</span></button>
+            <button class="project-button" type="button" data-project="digilocker"><strong>DigiLocker</strong><span>Government digital services frontend implementation.</span></button>
+            <button class="project-button" type="button" data-project="sidbi"><strong>SIDBI</strong><span>Optimized and accessibility-compliant frontend components.</span></button>
+            <button class="project-button" type="button" data-project="vertel"><strong>Vertel Portal</strong><span>Angular-based telecom dashboard and portal development.</span></button>
+            <button class="project-button" type="button" data-project="ux4g"><strong>UX4G Government Platforms</strong><span>Responsive and accessibility-focused government applications.</span></button>
+            <button class="project-button" type="button" data-project="apaar"><strong>APAAR Education Portal</strong><span>Frontend development with responsive SCSS architecture.</span></button>
+            <button class="project-button" type="button" data-project="nixi"><strong>NIXI & IndiaIGF</strong><span>WordPress-based responsive web platforms.</span></button>
+          </div>
+          <article class="project-screen" id="projectScreen" data-reveal>
+            <div class="screen-top">
+              <div class="font-mono text-xs text-cyan-100/70">/project.preview</div>
+              <div class="font-mono text-xs text-white/45" id="projectMetric">portal.architecture()</div>
+            </div>
+            <div class="screen-window">
+              <div class="font-mono text-xs uppercase tracking-[.18em] text-pink-200/70" id="projectEyebrow">Angular 16 enterprise interface</div>
+              <h3 class="project-title mt-3" id="projectTitle">Audit360 Portal</h3>
+              <p class="mt-4 leading-8 text-white/70" id="projectCopy">A responsive enterprise platform shaped around reusable Angular components, SCSS architecture, dense dashboard workflows, and maintainable UI patterns.</p>
+              <div class="project-tags" id="projectTags"></div>
+              <div class="preview-grid" aria-hidden="true">
+                <div class="preview-chart"></div>
+                <div class="preview-panel"></div>
+              </div>
+              <div class="mt-4 grid gap-3 sm:grid-cols-3">
+                <div class="rounded-2xl border border-white/10 bg-white/[.04] p-3 font-mono text-xs text-white/60">responsive: true</div>
+                <div class="rounded-2xl border border-white/10 bg-white/[.04] p-3 font-mono text-xs text-white/60">a11y: focused</div>
+                <div class="rounded-2xl border border-white/10 bg-white/[.04] p-3 font-mono text-xs text-white/60">ui: scalable</div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="achievements" class="section-pad" data-section>
+      <div class="section-shell">
+        <div data-reveal>
+          <span class="section-eyebrow">06 / Achievements</span>
+          <h2 class="section-title">Proof points that read like engineering signals.</h2>
+        </div>
+        <div class="achievement-grid">
+          <article class="achievement-card" data-reveal><div class="num">9+</div><h3>Years of frontend practice</h3><p>Long-term experience across UI design, responsive frontend development, Angular, and enterprise delivery.</p></article>
+          <article class="achievement-card" data-reveal><div class="num">7+</div><h3>Major named platforms</h3><p>Audit360, DigiLocker, SIDBI, Vertel, UX4G, APAAR, NIXI, and IndiaIGF project exposure.</p></article>
+          <article class="achievement-card" data-reveal><div class="num">WCAG</div><h3>Accessibility awareness</h3><p>Resume-backed focus on accessibility, responsive design, and cross-browser compatibility.</p></article>
+          <article class="achievement-card" data-reveal><div class="num">UI→FE</div><h3>Design-to-code fluency</h3><p>Figma, Photoshop, Illustrator, prototyping, and pixel-accurate implementation background.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section-pad" data-section>
+      <div class="section-shell">
+        <div data-reveal>
+          <span class="section-eyebrow">07 / Services</span>
+          <h2 class="section-title">Where Ershad can create frontend leverage.</h2>
+        </div>
+        <div class="services-grid">
+          <article class="service-card tilt-card" data-reveal>
+            <div class="service-icon">01</div>
+            <h3>Angular Application Development</h3>
+            <p>Reusable component architecture, TypeScript implementation, dashboard interfaces, enterprise portal views, and maintainable frontend systems.</p>
+          </article>
+          <article class="service-card tilt-card" data-reveal>
+            <div class="service-icon">02</div>
+            <h3>Responsive UI Systems</h3>
+            <p>Mobile-first layouts, SCSS/Tailwind styling systems, cross-browser behavior, and polished interactions across desktop, tablet, and mobile.</p>
+          </article>
+          <article class="service-card tilt-card" data-reveal>
+            <div class="service-icon">03</div>
+            <h3>Design-to-Frontend Execution</h3>
+            <p>Figma-to-code implementation, UI polishing, design consistency, accessibility-minded states, and production-ready frontend refinement.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section-pad" data-section>
+      <div class="section-shell">
+        <div data-reveal>
+          <span class="section-eyebrow">08 / Contact</span>
+          <h2 class="section-title">Ready to ship the next interface?</h2>
+          <p class="section-copy mt-5">Use the terminal-inspired form or contact directly. The form opens a prefilled email and does not need a backend.</p>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-card" data-reveal>
+            <div class="contact-terminal">
+              <div class="term-bar"><span class="term-dot"></span><span class="term-dot"></span><span class="term-dot"></span><span class="ml-2 text-white/45">contact.cli</span></div>
+              <p class="text-white/70">$ connect --role="Angular Developer" --location="New Delhi"</p>
+            </div>
+            <div class="social-list">
+              <a class="social-link" href="mailto:ershadalam92@gmail.com"><span>Email</span><span class="font-mono text-cyan-100/70">ershadalam92@gmail.com</span></a>
+              <a class="social-link" href="tel:+919911745157"><span>Phone</span><span class="font-mono text-cyan-100/70">+91-9911745157</span></a>
+              <a class="social-link" href="https://www.linkedin.com/in/ershad-alam-50405a49/" target="_blank" rel="noreferrer"><span>LinkedIn</span><span class="font-mono text-cyan-100/70">ershad-alam</span></a>
+              <div class="social-link"><span>Location</span><span class="font-mono text-cyan-100/70">New Delhi, India</span></div>
+            </div>
+          </div>
+          <form class="contact-card" id="contactForm" data-reveal>
+            <div class="grid gap-3 sm:grid-cols-2">
+              <label><span class="mb-2 block font-mono text-xs text-white/50">name</span><input class="field" name="name" autocomplete="name" placeholder="Your name"></label>
+              <label><span class="mb-2 block font-mono text-xs text-white/50">email</span><input class="field" name="email" type="email" autocomplete="email" placeholder="you@company.com"></label>
+            </div>
+            <label class="mt-3 block"><span class="mb-2 block font-mono text-xs text-white/50">message</span><textarea class="field" name="message" placeholder="Tell Ershad about the Angular / frontend work..."></textarea></label>
+            <button class="magnetic btn btn-primary mt-4 w-full" type="submit">Generate email</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="section-shell flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
+      <p>© <span>2026</span> Ershad Alam. Frontend systems, Angular interfaces, and responsive UI craft.</p>
+      <p class="font-mono text-xs">portfolio.deploy({ status: 'production-ready' })</p>
+    </div>
+  </footer>
+
+  <script defer src="assets/vendor/gsap.min.js"></script>
+  <script defer src="assets/vendor/ScrollTrigger.min.js"></script>
+  <script defer src="assets/js/main.js"></script>
+</body>
+</html>

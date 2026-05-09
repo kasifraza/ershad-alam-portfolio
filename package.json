@@ -1,0 +1,22 @@
+{
+  "name": "ershad-portfolio",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node --check src/main.js && node --check scripts/build.mjs && node --check scripts/check-assets.mjs && node scripts/check-assets.mjs",
+    "serve": "npx http-server dist -p 4173 -s",
+    "dev": "npx @tailwindcss/cli -i ./src/input.css -o ./dist/styles.css --watch"
+  },
+  "keywords": [],
+  "author": "Ershad Alam",
+  "license": "MIT",
+  "description": "Premium futuristic Angular developer portfolio for Ershad Alam.",
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.2.4",
+    "gsap": "^3.15.0",
+    "lighthouse": "^12.8.2",
+    "simple-icons": "^16.18.1",
+    "tailwindcss": "^4.2.4"
+  }
+}
